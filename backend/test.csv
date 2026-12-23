@@ -1,0 +1,11 @@
+Product,Region,Month,Sales,Profit
+Laptop,North,Jan,1200,300
+Laptop,North,Jan,1200,300
+Phone,South,Jan,800,150
+Phone,South,Feb,,120
+Tablet,East,Feb,600,
+Laptop,West,Mar,1500,400
+Tablet,East,Mar,600,90
+Laptop,North,Jan,1200,300
+Phone,South,Feb,850,120
+Tablet,West,Apr,700,110
